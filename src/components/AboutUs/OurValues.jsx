@@ -65,59 +65,56 @@ const OurValues = () => {
   return (
     <div className="bg-black text-white min-h-screen p-8">
       <div className="max-w-7xl mx-auto">
-        {/* Stats Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 60 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          viewport={{ once: true, amount: 0.3 }}
-          className="mb-16"
-        >
-          <div className="flex flex-col lg:flex-row items-center justify-center gap-2 lg:gap-0 ">
-            {/* 25 Products Card */}
-            <div
-              className="text-center p-10 w-180 relative h-[15.5rem]"
-              style={{
-                backgroundColor: "#1B1B1B",
-                clipPath: "polygon(0 0, 100% 0, 77% 100%, 0 100%)",
-              }}
-            >
-              <div
-                className="flex text-7xl font-bold mb-2 p-10 px-40  "
-                style={{ color: "#D01A1A" }}
-              >
-                <CountingNumber target={25} />
-              <div className="text-white md:text-6xl text-4xl md:px-4 md:py-2 py-5 px-5">Products</div>
-              </div>
-              {/* <div className="text-white text-xl">Products</div> */}
-            </div>
-
-            {/* 15 Years Card */}
-            <div
-              className="text-center p-10 w-180 relative h-[15.5rem] -ml-6 lg:-ml-25"
-              style={{
-                backgroundColor: "#1B1B1B",
-                clipPath: "polygon(25% 0px, 100% 0px, 100% 100%, 0% 100%)",
-              }}
-            >
-              {/* <div
-                className="text-6xl font-bold mb-2"
-                style={{ color: "#D01A1A" }}
-              >
-                <CountingNumber target={15} />
-              </div> */}
-              <div className="flex text-white text-2xl  md:px-30 md:py-10 px-40">
-                Years of Combined Sales <br /> & Operation Expertise
-                <div
-                className="text-7xl font-bold mb-2 px-2 "
-                style={{ color: "#D01A1A" }}
-              >
-                <CountingNumber target={15} />
-              </div>
-              </div>
-            </div>
+{/* Stats Section */}
+<motion.div
+  initial={{ opacity: 0, y: 60 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, ease: "easeOut" }}
+  viewport={{ once: true, amount: 0.3 }}
+  className="mb-16"
+>
+  <div className="flex flex-col lg:flex-row items-center justify-center w-full max-w-6xl mx-auto">
+    
+    {/* 25 Products Card */}
+    <div
+      className="text-center p-10 h-[15.5rem] flex-shrink-0 w-full lg:w-1/2"
+      style={{
+        backgroundColor: "#1B1B1B",
+        clipPath: "polygon(0 0, 100% 0, 80% 100%, 0 100%)",
+      }}
+    >
+      <div className="flex items-center justify-center h-full">
+        <div className="flex items-center">
+          <div className="text-7xl font-bold" style={{ color: "#D01A1A" }}>
+            <CountingNumber target={25} />
           </div>
-        </motion.div>
+          <div className="text-white md:text-6xl text-4xl ml-4">
+            Products
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {/* 15 Years Card */}
+    <div
+      className="text-center p-10 h-[15.5rem] flex-shrink-0 w-full lg:w-1/2"
+      style={{
+        backgroundColor: "#1B1B1B",
+        clipPath: "polygon(20% 0, 100% 0, 100% 100%, 0 100%)",
+      }}
+    >
+      <div className="flex items-center justify-center h-full">
+        <span className="text-white text-2xl leading-snug mr-4">
+          Years of Combined Sales <br /> & Operation Expertise
+        </span>
+        <div className="text-7xl font-bold" style={{ color: "#D01A1A" }}>
+          <CountingNumber target={15} />
+        </div>
+      </div>
+    </div>
+  </div>
+</motion.div>
+
 
         {/* Mission and Vision Section (unchanged animation) */}
         <div
